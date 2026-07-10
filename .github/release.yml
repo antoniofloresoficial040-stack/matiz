@@ -1,0 +1,22 @@
+changelog:
+  exclude:
+    labels:
+      - skip-changelog
+  categories:
+    - title: Novedades
+      labels:
+        - "type: feature"
+        - enhancement
+    - title: Correcciones
+      labels:
+        - "type: bug"
+        - bug
+    - title: Documentación
+      labels:
+        - "type: docs"
+        - "area: docs"
+    - title: Mantenimiento
+      labels:
+        - dependencies
+        - "area: automation"
+        - "*"

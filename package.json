@@ -1,0 +1,22 @@
+{
+  "name": "matiz",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Generador accesible de paletas de color, sin dependencias de producción.",
+  "scripts": {
+    "lint": "node --check src/color.js && node --check src/app.js",
+    "test": "node --test",
+    "check": "npm run lint && npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "color",
+    "palette",
+    "accessibility",
+    "design-system"
+  ],
+  "license": "MIT"
+}

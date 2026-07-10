@@ -1,0 +1,26 @@
+title: "[Idea] "
+labels:
+  - ideas
+body:
+  - type: markdown
+    attributes:
+      value: Comparte una idea temprana y ayuda a darle forma con la comunidad.
+  - type: textarea
+    id: opportunity
+    attributes:
+      label: Oportunidad
+      description: ¿Qué sería mejor si esta idea existiera?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: Describe el enfoque, sus ventajas y sus posibles límites.
+    validations:
+      required: true
+  - type: input
+    id: references
+    attributes:
+      label: Referencias
+      description: Enlaces o ejemplos relacionados.

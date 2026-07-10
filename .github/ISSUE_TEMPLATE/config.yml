@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Reportar una vulnerabilidad
+    url: https://github.com/antoniofloresoficial040-stack/matiz/security/advisories/new
+    about: Comunica problemas de seguridad de forma privada.
+  - name: Guía de soporte
+    url: https://github.com/antoniofloresoficial040-stack/matiz/blob/main/SUPPORT.md
+    about: Consulta dónde dirigir cada tipo de solicitud.
