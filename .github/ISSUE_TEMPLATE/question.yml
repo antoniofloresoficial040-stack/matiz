@@ -1,0 +1,29 @@
+name: Hacer una pregunta
+description: Solicita ayuda para usar o entender Matiz.
+title: "question: "
+labels:
+  - question
+body:
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Antes de preguntar
+      options:
+        - label: He consultado el README y los issues existentes.
+          required: true
+        - label: No estoy comunicando una vulnerabilidad.
+          required: true
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Pregunta
+      description: Incluye el objetivo y el punto en el que necesitas ayuda.
+    validations:
+      required: true
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: ¿Qué has probado?
+      description: Comparte código, enlaces o resultados relevantes.

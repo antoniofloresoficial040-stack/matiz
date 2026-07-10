@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#6750A4">
+    <meta name="description" content="Genera una escala de color accesible, copia variables CSS y exporta tu paleta en segundos.">
+    <meta property="og:title" content="Matiz — Paletas de color con criterio">
+    <meta property="og:description" content="Una pequeña herramienta abierta para crear escalas de color accesibles.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://antoniofloresoficial040-stack.github.io/matiz/docs/assets/social-preview.png">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="stylesheet" href="styles.css">
+    <title>Matiz — Paletas de color con criterio</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Matiz, inicio">
+        <span class="brand__mark" aria-hidden="true">M</span>
+        <span>matiz</span>
+      </a>
+      <a class="github-link" href="https://github.com/antoniofloresoficial040-stack/matiz" target="_blank" rel="noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2.23c-3.22.7-3.9-1.37-3.9-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.57-.3-5.27-1.29-5.27-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.75 0C15.03 5 16 5.31 16 5.31c.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.71 5.39-5.29 5.68.42.36.79 1.06.79 2.14v3.18c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7Z"/></svg>
+        GitHub
+      </a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow">Color sin complicaciones</p>
+        <h1 id="hero-title">De un color a todo un <span>sistema.</span></h1>
+        <p class="hero__copy">Crea una escala coherente, comprueba su contraste y llévatela a tu proyecto en CSS o JSON.</p>
+
+        <form class="color-form" data-color-form novalidate>
+          <label class="picker" aria-label="Seleccionar color">
+            <input type="color" value="#6750A4" data-color-picker>
+            <span aria-hidden="true"></span>
+          </label>
+          <div class="field">
+            <label for="base-color">Color base</label>
+            <input id="base-color" type="text" value="#6750A4" inputmode="text" autocomplete="off" spellcheck="false" maxlength="7" data-color-input aria-describedby="color-error">
+          </div>
+          <button class="button button--primary" type="submit">Crear escala</button>
+          <button class="button button--quiet" type="button" data-random aria-label="Generar un color al azar" title="Color al azar">↻</button>
+        </form>
+        <p class="form-error" id="color-error" data-color-error aria-live="polite"></p>
+      </section>
+
+      <section class="workspace" aria-labelledby="palette-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Escala generada</p>
+            <h2 id="palette-title">Tu paleta</h2>
+          </div>
+          <div class="actions" role="group" aria-label="Acciones de la paleta">
+            <button class="button button--secondary" type="button" data-copy-css>Copiar CSS</button>
+            <button class="button button--secondary" type="button" data-export-json>Exportar JSON</button>
+            <button class="button button--icon" type="button" data-share aria-label="Copiar enlace para compartir" title="Compartir">↗</button>
+          </div>
+        </div>
+
+        <div class="palette" data-palette aria-live="polite"></div>
+        <p class="workspace__hint"><span aria-hidden="true">●</span> Pulsa cualquier muestra para copiar su valor. El texto de cada bloque usa el color con mejor contraste.</p>
+      </section>
+
+      <section class="principles" aria-labelledby="principles-title">
+        <div>
+          <p class="eyebrow">Pequeña, pero responsable</p>
+          <h2 id="principles-title">Hecha con buenas decisiones.</h2>
+        </div>
+        <div class="principles__grid">
+          <article>
+            <span aria-hidden="true">01</span>
+            <h3>Accesible</h3>
+            <p>Contraste calculado con WCAG y navegación completa por teclado.</p>
+          </article>
+          <article>
+            <span aria-hidden="true">02</span>
+            <h3>Ligera</h3>
+            <p>HTML, CSS y JavaScript nativos. Cero dependencias en producción.</p>
+          </article>
+          <article>
+            <span aria-hidden="true">03</span>
+            <h3>Abierta</h3>
+            <p>Código MIT, decisiones documentadas y contribuciones bienvenidas.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Matiz <span>v1.0.0</span> · Hecho como laboratorio de GitHub.</p>
+      <nav aria-label="Enlaces del pie">
+        <a href="https://github.com/antoniofloresoficial040-stack/matiz/issues">Issues</a>
+        <a href="https://github.com/antoniofloresoficial040-stack/matiz/blob/main/CONTRIBUTING.md">Contribuir</a>
+        <a href="https://github.com/antoniofloresoficial040-stack/matiz/blob/main/LICENSE">MIT</a>
+      </nav>
+    </footer>
+
+    <div class="toast" data-toast role="status" aria-live="polite"></div>
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>

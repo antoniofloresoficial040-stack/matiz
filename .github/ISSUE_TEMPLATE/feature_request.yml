@@ -1,0 +1,54 @@
+name: Proponer una mejora
+description: Sugiere una función o una mejora de experiencia.
+title: "feat: "
+labels:
+  - "type: feature"
+  - "status: triage"
+body:
+  - type: markdown
+    attributes:
+      value: Gracias por compartir una idea. Describe primero el problema; así podremos valorar distintas soluciones.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Comprobaciones previas
+      options:
+        - label: He buscado propuestas similares.
+          required: true
+        - label: Esta propuesta encaja con una herramienta de paletas de color.
+          required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema
+      description: ¿Qué necesidad tienes y quién se beneficiaría?
+      placeholder: Cuando intento… me resulta difícil…
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Propuesta
+      description: Explica una posible solución sin limitar otras alternativas.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas consideradas
+      description: ¿Cómo resuelves hoy esta necesidad?
+
+  - type: dropdown
+    id: contribution
+    attributes:
+      label: ¿Te gustaría contribuir?
+      options:
+        - Sí, puedo preparar una pull request
+        - Quizá, con orientación
+        - No por ahora
+    validations:
+      required: true

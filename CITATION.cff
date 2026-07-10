@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Si usas Matiz en un trabajo, puedes citarlo con estos datos."
+title: Matiz
+abstract: "Generador accesible de escalas de color y repositorio demostrativo de prácticas de GitHub."
+type: software
+authors:
+  - family-names: Flores
+    given-names: Antonio
+repository-code: "https://github.com/antoniofloresoficial040-stack/matiz"
+url: "https://antoniofloresoficial040-stack.github.io/matiz/"
+license: MIT
+version: 1.0.0
+date-released: 2026-07-10
+keywords:
+  - color palette
+  - accessibility
+  - design system

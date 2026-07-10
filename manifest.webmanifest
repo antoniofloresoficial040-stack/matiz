@@ -1,0 +1,17 @@
+{
+  "name": "Matiz — Paletas de color",
+  "short_name": "Matiz",
+  "description": "Genera escalas de color accesibles.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F8F9FC",
+  "theme_color": "#6750A4",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

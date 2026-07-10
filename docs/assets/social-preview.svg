@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0D1117"/><stop offset="1" stop-color="#261B3D"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1030" cy="60" r="400" fill="#8B5CF6" opacity=".16"/>
+  <g transform="translate(85 100)">
+    <rect width="68" height="68" rx="18" fill="#7257B5"/>
+    <path d="M17 49V19h7l10 15 10-15h7v30h-8V32L34 45l-9-13v17z" fill="#fff"/>
+    <text y="185" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="92" font-weight="750" letter-spacing="-5">MATIZ</text>
+    <text y="260" fill="#A78BFA" font-family="Georgia,serif" font-style="italic" font-size="55">Paletas con criterio.</text>
+    <text y="322" fill="#B7BFCC" font-family="Inter,Arial,sans-serif" font-size="25">Un laboratorio de GitHub pequeño y completo.</text>
+  </g>
+  <g transform="translate(755 122)">
+    <rect width="300" height="385" rx="28" fill="#fff" opacity=".06" stroke="#fff" stroke-opacity=".14"/>
+    <g transform="translate(45 42)"><rect width="210" height="45" rx="12" fill="#F3F0F9"/><rect y="45" width="210" height="45" fill="#D7CCE9"/><rect y="90" width="210" height="45" fill="#AF9ACF"/><rect y="135" width="210" height="45" fill="#876FBA"/><rect y="180" width="210" height="45" fill="#6750A4"/><rect y="225" width="210" height="45" fill="#4A3976"/><rect y="270" width="210" height="45" rx="12" fill="#271E3E"/></g>
+  </g>
+</svg>
